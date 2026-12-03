@@ -1,21 +1,30 @@
-### Hi there 👋, I'm Mirko Salomon
-- 📫 How to reach me: mmirkosalomon@gmail.com
-- ⚡ Fun fact: I do Brazilian Jiu-Jitsu, Skiing and Snowboard, chess and I love football
+# Hi, I'm Mirko 👋
 
+I'm passionate about **Digital Transformation, CRM, Data and AI**, with a particular focus on creating better **Digital Customer Experiences across Sales, Service and Marketing**.
 
-<!--
-**alsomone/alsomone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My interests sit at the intersection of business and technology: using **analytics, data, automation and AI** to solve real business problems and improve how organizations understand and engage with their customers.
 
-Here are some ideas to get you started:
+## 💡 Areas I'm passionate about
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: mmirkosalomon@gmail.com
-- ⚡ Fun fact: I do Brazilian Jiu-Jitsu, Skiing and Snowboard, chess and I love football
+- 🚀 Digital Transformation
+- 👥 CRM & Digital Customer Experience
+- 💼 Sales, Service & Marketing
+- 📊 Business Analytics & Data
+- 🤖 AI, LLMs & AI Agents
+- 🐍 Python & Applied AI Prototyping
 
-#### Languages and Tools:
-- [image](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg) ![image](https://github.com/alsomone/alsomone/assets/56995572/e356b57c-6f0a-4235-9f14-d0bee363f5f0) ![image](https://github.com/alsomone/alsomone/assets/56995572/481f1067-9f79-4e30-b87e-ae259fe1de0e)
--->
+## 🛠️ Languages & Tools
+
+Python • SQL • Power BI • Git • GitHub
+
+## 🌍 Beyond work
+
+🥋 Brazilian Jiu-Jitsu  
+⛷️ Skiing & Snowboarding  
+♟️ Chess  
+⚽ Football
+
+## 📫 Connect with me
+
+💼 [LinkedIn](https://www.linkedin.com/in/mirko-salomon-827b81a3/)  
+📧 [Email](mailto:mmirkosalomon@gmail.com)
